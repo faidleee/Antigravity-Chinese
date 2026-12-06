@@ -850,5 +850,17 @@
   "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires Google Chrome.": "为浏览器子 Agent（通过 /browser 调用）配置允许和禁止的 URL。需要 Google Chrome。",
   "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires": "为浏览器子 Agent（通过 /browser 调用）配置允许和禁止的 URL。需要",
   "Configure allowed and denied URLs for the browser subagent (invoked with": "为浏览器子 Agent 配置允许和禁止的 URL（调用方式：",
-  "). Requires": "）。需要"
+  "). Requires": "）。需要",
+  "Chat Layout": "对话布局",
+  "Conversation width": "对话框宽度",
+  "Fill": "铺满",
+  "Context and quota indicator": "上下文与配额指示器",
+  "Context and Quota Indicator": "上下文与配额指示器",
+  "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细与模型配额。",
+  "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细与模型配额",
+  "Accessibility": "辅助功能",
+  "Screen reader mode": "屏幕阅读器模式",
+  "Screen Reader Mode": "屏幕阅读器模式",
+  "Optimize the interface and terminal output for screen readers.": "为屏幕阅读器优化界面和终端输出。",
+  "Optimize the interface and terminal output for screen readers": "为屏幕阅读器优化界面和终端输出"
 }

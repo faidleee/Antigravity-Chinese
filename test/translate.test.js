@@ -96,7 +96,11 @@ function 测试_动态模式与高频界面词条匹配() {
     'Conversation Steps', 'Verbose', 'Contrast', 'Strong', 'Font',
     'Enable Notifications for Agent', 'Sound', 'Enable Sounds for Agent', 'Volume',
     'Download Location', 'Change...', 'Browsing History', 'Clear', 'Browser Subagent',
-    'Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires'
+    'Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires',
+    'Chat Layout', 'Conversation width', 'Fill', 'Context and quota indicator',
+    'Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.',
+    'Accessibility', 'Screen reader mode',
+    'Optimize the interface and terminal output for screen readers.'
   ];
 
   for (const term of requiredTerms) {
